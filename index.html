@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TESTEJJ</title>
+    <link rel = "stylesheet" href="style.css" type = "text/css">
+<script src="script.js"></script>
+
+</head>
+    
+<body>
+
+<h1>CADASTRO</h1>
+
+<div class="topo">
+
+    <label class="labelIsterEgui">DESCE UM POKINEO</label>
+
+    <form id="form-cadastro" onsubmit="cadastrar(event)">
+        <label for="intup-nome">Nome:</label>
+        <input id="intup-nome" placeholder="Digite seu nome" type="text" required>
+
+        <label for="intup-email">Email:</label>
+        <input id="intup-email" placeholder="Digite seu email" type="email" required>
+
+        <label for="intup-Senha">Senha:</label>
+        <input id="intup-Senha" placeholder="Digite sua senha" type="password" required>
+
+        <button type="submit">Cadastrar</button>
+
+        
+    <button type="button" onclick="verCadastrados()" class="button-cadastrados">
+Ver Cadastrados
+</button>
+
+    </form>
+
+</div>
+
+<label class="labelDoglinha">eu amo o corinthians</label>
+
+<div class="caixa-fixa">
+    <img src="/Midia/SeloBr.png" alt="slapo" width="60">
+  </div>
+
+<footer class="rodape">
+    © 2026 Caina&Lucas.ltda - Todos os direitos reservados
+</footer>
+
+<div class = "caixaDaEsquerda">
+
+    <label>"Banana</label>
+
+</div>
+
+<div>
+
+    <button type ="button" >BotaoFoda</button>
+
+
+
+</div>
+
+<div id="overlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); align-items:center; justify-content:center;">
+    
+    <div style="background:black; padding:20px; border-radius:10px; color:#00ff55;">
+        <p id="mensagem"></p>
+        <button onclick="fecharOverlay()">Fechar</button>
+    </div>
+
+</div>
+
+</body>
